@@ -4,18 +4,11 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Harish Solanki | System Administrator & Cybersecurity</title>
+<title>Harish R. Solanki | IT & Cybersecurity Portfolio</title>
 
 <style>
-* {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
-    scroll-behavior: smooth;
-}
-
 :root {
-    --bg: #080d18;
+    --bg: #08111f;
     --card: #142238;
     --blue: #60a5fa;
     --cyan: #67e8f9;
@@ -24,8 +17,15 @@
     --border: #2a3d59;
 }
 
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
 body {
-    font-family: Arial, Helvetica, sans-serif;
+    font-family: Arial, sans-serif;
     background: var(--bg);
     color: var(--white);
     line-height: 1.7;
@@ -45,6 +45,7 @@ a {
     display: flex;
     justify-content: space-between;
     align-items: center;
+    flex-wrap: wrap;
     padding: 17px 7%;
     background: #080d18;
     border-bottom: 1px solid var(--border);
@@ -59,7 +60,7 @@ a {
 .nav-links {
     display: flex;
     flex-wrap: wrap;
-    gap: 20px;
+    gap: 18px;
     font-size: 14px;
 }
 
@@ -92,7 +93,6 @@ a {
     padding: 7px 18px;
     margin-bottom: 22px;
     font-size: 13px;
-    letter-spacing: 1px;
 }
 
 .hero h1 {
@@ -106,8 +106,8 @@ a {
 
 .hero p {
     color: var(--muted);
-    max-width: 720px;
-    margin-bottom: 28px;
+    max-width: 750px;
+    margin-bottom: 25px;
 }
 
 .btn {
@@ -118,10 +118,6 @@ a {
     border-radius: 8px;
     margin: 5px;
     font-weight: bold;
-}
-
-.btn:hover {
-    background: #3b82f6;
 }
 
 .btn-outline {
@@ -183,13 +179,6 @@ a {
     margin-top: 10px;
 }
 
-.tag {
-    display: inline-block;
-    color: var(--cyan);
-    font-size: 12px;
-    margin-top: 12px;
-}
-
 /* SKILLS */
 
 .skills {
@@ -205,21 +194,6 @@ a {
     border-radius: 30px;
     padding: 8px 16px;
     font-size: 14px;
-}
-
-/* PROJECTS */
-
-.project-number {
-    color: var(--cyan);
-    font-size: 13px;
-    letter-spacing: 1px;
-    margin-bottom: 8px;
-}
-
-.project-type {
-    color: #facc15;
-    font-size: 12px;
-    margin-top: 12px;
 }
 
 /* CONTACT */
@@ -259,10 +233,12 @@ footer {
 <!-- NAVBAR -->
 
 <nav class="navbar">
+
     <div class="logo">Harish.</div>
 
     <div class="nav-links">
         <a href="#about">About</a>
+        <a href="#roles">Career</a>
         <a href="#skills">Skills</a>
         <a href="#experience">Experience</a>
         <a href="#projects">Projects</a>
@@ -270,6 +246,7 @@ footer {
         <a href="#education">Education</a>
         <a href="#contact">Contact</a>
     </div>
+
 </nav>
 
 <!-- HERO SECTION -->
@@ -277,27 +254,25 @@ footer {
 <header class="hero">
 
     <div class="hero-label">
-        SYSTEM ADMINISTRATION | CYBERSECURITY
+        IT | QUALITY ASSURANCE | CYBERSECURITY
     </div>
 
     <h1>Hello, I'm <span>Harish Solanki</span></h1>
 
     <p>
-        Aspiring System Administrator with an academic
-        background in IT - Network Security and practical
-        experience with Windows Server, Linux Server and
-        PowerShell in virtual lab environments.
+        MSc IT (Network Security) Graduate.
+        Interested in QA Testing, SOC Analyst L1,
+        VAPT, Cybersecurity and IT Infrastructure.
     </p>
 
     <div>
         <a href="#projects" class="btn">
-            View My Projects
+            View Projects
         </a>
 
-        <a href="https://github.com/HariSolanki90"
-           target="_blank"
+        <a href="mailto:harisolanki310@gmail.com"
            class="btn btn-outline">
-            GitHub Profile
+            Contact Me
         </a>
     </div>
 
@@ -316,25 +291,76 @@ footer {
     <div class="card">
 
         <p>
-            Hello! I am Harish Solanki from Ahmedabad, India.
-            I have completed my Master of Science in IT
-            (Network Security) and Bachelor of Computer
-            Applications (BCA).
+            Hello! I am Harish R. Solanki from Ahmedabad,
+            India. I have completed my Master of Science
+            in IT (Network Security) and Bachelor of
+            Computer Applications (BCA).
 
-            During my MSc.IT studies, I worked with Windows
-            Server, Linux Server and PowerShell in virtual
-            lab environments.
+            My academic work includes Windows Server,
+            Linux Server and PowerShell practicals in
+            virtual lab environments.
 
             I have also completed cybersecurity internships
-            and academic projects related to cybersecurity
-            and application security.
+            and academic projects related to application
+            security, Reflected XSS and file encryption.
 
-            I am interested in System Administration,
-            Linux, Windows Server, Networking,
-            IT Infrastructure and Cybersecurity.
+            I am looking for entry-level opportunities
+            in QA Testing, SOC Analyst L1 and VAPT.
         </p>
 
     </div>
+
+</section>
+
+<!-- CAREER TRACKS -->
+
+<section class="section" id="roles">
+
+    <h2 class="section-title">
+        Career <span>Opportunities</span>
+    </h2>
+
+    <div class="grid">
+
+        <div class="card">
+            <h3>QA Tester</h3>
+            <p>
+                Interested in software quality assurance,
+                manual testing, identifying application
+                issues and documenting test results.
+            </p>
+            <div class="meta">
+                Target: QA Trainee / Manual Tester
+            </div>
+        </div>
+
+        <div class="card">
+            <h3>SOC Analyst L1</h3>
+            <p>
+                Knowledge of cybersecurity fundamentals
+                and network security. Interested in
+                security monitoring, alert analysis
+                and incident response.
+            </p>
+            <div class="meta">
+                Target: SOC Analyst L1 / SOC Trainee
+            </div>
+        </div>
+
+        <div class="card">
+            <h3>VAPT / Penetration Testing</h3>
+            <p>
+                Academic exposure to Reflected XSS
+                and cybersecurity internship activities
+                involving vulnerability assessment.
+            </p>
+            <div class="meta">
+                Target: VAPT Trainee / Security Tester
+            </div>
+        </div>
+
+    </div>
+
 </section>
 
 <!-- TECHNICAL SKILLS -->
@@ -349,87 +375,28 @@ footer {
 
         <div class="skills">
 
+            <span class="skill">Cybersecurity</span>
+            <span class="skill">VAPT Concepts</span>
+            <span class="skill">Ethical Hacking</span>
+            <span class="skill">Network Security</span>
+            <span class="skill">TCP/IP</span>
             <span class="skill">Windows Server</span>
             <span class="skill">Linux Server</span>
             <span class="skill">PowerShell</span>
-            <span class="skill">Networking</span>
-            <span class="skill">TCP/IP</span>
-            <span class="skill">Cybersecurity</span>
-            <span class="skill">Penetration Testing</span>
-            <span class="skill">Vulnerability Assessment</span>
             <span class="skill">Python</span>
+            <span class="skill">SQL</span>
             <span class="skill">HTML</span>
             <span class="skill">CSS</span>
-            <span class="skill">MS-SQL</span>
-            <span class="skill">Microsoft Excel</span>
+            <span class="skill">.NET</span>
+            <span class="skill">MS Excel</span>
+            <span class="skill">Documentation</span>
 
         </div>
 
         <p class="meta">
             Server and PowerShell skills include
-            academic practical work in virtual lab
-            environments during MSc.IT.
+            academic practical work in virtual labs.
         </p>
-
-    </div>
-</section>
-
-<!-- HANDS-ON EXPERIENCE -->
-
-<section class="section" id="experience">
-
-    <h2 class="section-title">
-        Hands-on <span>Lab Experience</span>
-    </h2>
-
-    <div class="grid">
-
-        <div class="card">
-
-            <h3>Windows Server</h3>
-
-            <p>
-                Worked with Windows Server in a virtual
-                environment during MSc.IT (Network Security)
-                practical sessions.
-            </p>
-
-            <div class="tag">
-                Academic Lab Experience
-            </div>
-
-        </div>
-
-        <div class="card">
-
-            <h3>Linux Server</h3>
-
-            <p>
-                Worked with Linux Server in a virtual
-                environment as part of MSc.IT
-                (Network Security) practical learning.
-            </p>
-
-            <div class="tag">
-                Academic Lab Experience
-            </div>
-
-        </div>
-
-        <div class="card">
-
-            <h3>PowerShell</h3>
-
-            <p>
-                Performed practical work using PowerShell
-                during MSc.IT studies.
-            </p>
-
-            <div class="tag">
-                Academic Lab Experience
-            </div>
-
-        </div>
 
     </div>
 
@@ -437,7 +404,7 @@ footer {
 
 <!-- INTERNSHIPS -->
 
-<section class="section" id="internships">
+<section class="section" id="experience">
 
     <h2 class="section-title">
         Internship <span>Experience</span>
@@ -449,23 +416,17 @@ footer {
 
             <h3>Cyber Security Intern</h3>
 
-            <p>
-                Codevirus Security
-            </p>
+            <p><strong>Codevirus Security</strong></p>
 
             <p>
-                Completed a three-month Cyber Security
-                Internship and professional experience
-                program, including cybersecurity intern
-                project activities.
+                Completed a three-month cybersecurity
+                internship, including exposure to
+                Vulnerability Assessment and Penetration
+                Testing (VAPT).
             </p>
 
             <div class="meta">
-                January 2026 - April 2026
-            </div>
-
-            <div class="tag">
-                3 Months Internship
+                3 Months | Certificate: 31 July 2026
             </div>
 
         </div>
@@ -475,20 +436,16 @@ footer {
             <h3>Cyber Security & Ethical Hacking Intern</h3>
 
             <p>
-                CODTECH IT Solutions Pvt. Ltd.
+                <strong>CODTECH IT Solutions Pvt. Ltd.</strong>
             </p>
 
             <p>
-                Completed an internship program in
-                Cyber Security and Ethical Hacking.
+                Completed a Cyber Security and
+                Ethical Hacking internship programme.
             </p>
 
             <div class="meta">
-                January 5, 2025 - March 5, 2025
-            </div>
-
-            <div class="tag">
-                2 Months Internship
+                5 January 2025 – 5 March 2025
             </div>
 
         </div>
@@ -497,7 +454,7 @@ footer {
 
 </section>
 
-<!-- ACADEMIC PROJECTS -->
+<!-- PROJECTS -->
 
 <section class="section" id="projects">
 
@@ -507,78 +464,49 @@ footer {
 
     <div class="grid">
 
-        <!-- BCA PROJECT -->
-
         <div class="card">
 
-            <div class="project-number">
-                PROJECT 01 | BCA
-            </div>
-
-            <h3>Tours and Travels Website</h3>
+            <h3>Reflected XSS</h3>
 
             <p>
-                Developed an academic project titled
-                Tours and Travels during the final semester
-                of Bachelor of Computer Applications.
-
-                The project was focused on a
-                tours and travel-related website.
-            </p>
-
-            <div class="project-type">
-                BCA Final Semester Project
-            </div>
-
-        </div>
-
-        <!-- MSCIT SEMESTER 3 -->
-
-        <div class="card">
-
-            <div class="project-number">
-                PROJECT 02 | MSc.IT SEMESTER 3
-            </div>
-
-            <h3>XSS Reflected Pop-up</h3>
-
-            <p>
-                Worked on an academic project related to
+                Academic group project focused on
                 Reflected Cross-Site Scripting (XSS).
-
-                This was a group project completed
-                with a team of three members during
-                MSc.IT (Network Security).
+                Completed with a team of three members.
             </p>
 
-            <div class="project-type">
-                Group Project | 3 Members
+            <div class="meta">
+                MSc IT | Group Project
             </div>
 
         </div>
 
-        <!-- MSCIT SEMESTER 4 -->
-
         <div class="card">
-
-            <div class="project-number">
-                PROJECT 03 | MSc.IT SEMESTER 4
-            </div>
 
             <h3>File Encryption and Decryption</h3>
 
             <p>
-                Completed an individual academic project
-                focused on file encryption and decryption
-                during MSc.IT (Network Security).
-
-                The project explored protecting files
-                through encryption and recovering them
-                through decryption.
+                Individual academic project focused
+                on protecting files through encryption
+                and recovering them through decryption.
             </p>
 
-            <div class="project-type">
-                Individual Project
+            <div class="meta">
+                MSc IT | Individual Project
+            </div>
+
+        </div>
+
+        <div class="card">
+
+            <h3>Tours and Travels Website</h3>
+
+            <p>
+                Developed an academic Tours and Travels
+                website project during BCA.
+            </p>
+
+            <div class="meta">
+                BCA Final Semester Project
             </div>
 
         </div>
@@ -598,62 +526,33 @@ footer {
     <div class="grid">
 
         <div class="card">
-
             <h3>Cyber Security Internship</h3>
-
-            <p>
-                Codevirus Security
-                - Three Months Internship.
-            </p>
-
-            <div class="meta">
-                July 31, 2026
-            </div>
-
+            <p>Codevirus Security</p>
+            <div class="meta">31 July 2026</div>
         </div>
 
         <div class="card">
-
             <h3>Advanced Ethical Hacking in Hindi</h3>
-
-            <p>
-                GUVI - Certificate of Completion.
-            </p>
-
-            <div class="meta">
-                July 30, 2024
-            </div>
-
+            <p>GUVI</p>
+            <div class="meta">30 July 2024</div>
         </div>
 
         <div class="card">
-
-            <h3>Cyber Security & Ethical Hacking</h3>
-
-            <p>
-                CODTECH IT Solutions Pvt. Ltd.
-                - Internship Experience Certificate.
-            </p>
-
-            <div class="meta">
-                January - March 2025
-            </div>
-
-        </div>
-
-        <div class="card">
-
             <h3>Android Application Security Fundamentals</h3>
+            <p>Mobile Hacking Lab</p>
+            <div class="meta">20 January 2025</div>
+        </div>
 
-            <p>
-                Mobile Hacking Lab
-                - Certificate of Completion.
-            </p>
+        <div class="card">
+            <h3>Cyber Security & Ethical Hacking</h3>
+            <p>CODTECH IT Solutions Pvt. Ltd.</p>
+            <div class="meta">January – March 2025</div>
+        </div>
 
-            <div class="meta">
-                January 20, 2025
-            </div>
-
+        <div class="card">
+            <h3>Data Visualization in Python</h3>
+            <p>GUVI</p>
+            <div class="meta">1 August 2026</div>
         </div>
 
     </div>
@@ -674,16 +573,12 @@ footer {
 
             <h3>Master of Science in IT</h3>
 
-            <p>
-                Specialization: Network Security
-            </p>
+            <p>Specialisation: Network Security</p>
 
-            <p>
-                Gujarat University
-            </p>
+            <p>Gujarat University</p>
 
             <div class="meta">
-                2023 - 2025
+                2023 – 2025
             </div>
 
         </div>
@@ -692,12 +587,12 @@ footer {
 
             <h3>Bachelor of Computer Applications</h3>
 
-            <p>
-                Lokmanya College of Computer Applications
-            </p>
+            <p>Lokmanya College of Computer Applications</p>
+
+            <p>Gujarat University</p>
 
             <div class="meta">
-                2018 - 2022
+                2018 – 2022
             </div>
 
         </div>
@@ -717,14 +612,23 @@ footer {
     <div class="card contact">
 
         <p>
-            I am interested in System Administration,
-            IT Infrastructure, Linux, Windows Server
-            and Cybersecurity opportunities.
+            Open to QA Testing, SOC Analyst L1,
+            VAPT and Cybersecurity opportunities.
         </p>
 
-        <br>
+        <p>
+            Ahmedabad, Gujarat, India
+        </p>
 
-        <a href="mailto:Harisolanki310@gmail.com"
+        <p>
+            +91 8320864315
+        </p>
+
+        <p>
+            harisolanki310@gmail.com
+        </p>
+
+        <a href="mailto:harisolanki310@gmail.com"
            class="btn">
             Email Me
         </a>
@@ -748,10 +652,7 @@ footer {
 </main>
 
 <footer>
-
-    © 2026 Harish Solanki.
-    All Rights Reserved.
-
+    © 2026 Harish R. Solanki. All Rights Reserved.
 </footer>
 
 </body>
