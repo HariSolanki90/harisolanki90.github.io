@@ -4,655 +4,769 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Harish R. Solanki | IT & Cybersecurity Portfolio</title>
+<meta name="description" content="Harish R. Solanki — Entry-level QA Testing, SOC Analyst L1, VAPT, Server Administration and Computer Hardware / IT Support opportunities.">
+<title>Harish R. Solanki | QA • SOC • VAPT • IT Support</title>
 
 <style>
 :root {
-    --bg: #08111f;
-    --card: #142238;
-    --blue: #60a5fa;
-    --cyan: #67e8f9;
-    --white: #f1f5f9;
-    --muted: #b8c5d8;
-    --border: #2a3d59;
+  --bg: #08111f;
+  --panel: #111f33;
+  --panel2: #162943;
+  --line: #29415f;
+  --blue: #70b7ff;
+  --cyan: #67e8f9;
+  --text: #edf5ff;
+  --muted: #b7c7dc;
+  --gold: #f7d98a;
 }
 
 * {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
-    scroll-behavior: smooth;
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  scroll-behavior: smooth;
 }
 
 body {
-    font-family: Arial, sans-serif;
-    background: var(--bg);
-    color: var(--white);
-    line-height: 1.7;
+  font-family: Arial, Helvetica, sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  line-height: 1.7;
 }
 
 a {
-    color: inherit;
-    text-decoration: none;
+  color: inherit;
+  text-decoration: none;
 }
 
-/* NAVBAR */
-
-.navbar {
-    position: sticky;
-    top: 0;
-    z-index: 100;
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    flex-wrap: wrap;
-    padding: 17px 7%;
-    background: #080d18;
-    border-bottom: 1px solid var(--border);
+.nav {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  background: #08111fee;
+  border-bottom: 1px solid var(--line);
+  padding: 15px 6%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+  flex-wrap: wrap;
 }
 
 .logo {
-    font-size: 25px;
-    font-weight: bold;
-    color: var(--blue);
+  font-weight: 800;
+  color: var(--blue);
+  font-size: 23px;
 }
 
-.nav-links {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 18px;
-    font-size: 14px;
+.navlinks {
+  display: flex;
+  gap: 17px;
+  flex-wrap: wrap;
+  font-size: 14px;
+  color: var(--muted);
 }
 
-.nav-links a:hover {
-    color: var(--cyan);
+.navlinks a:hover {
+  color: var(--cyan);
 }
-
-/* HERO */
 
 .hero {
-    min-height: 520px;
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-    align-items: center;
-    text-align: center;
-    padding: 70px 20px;
-    background: radial-gradient(
-        ellipse at top,
-        #1c4774,
-        #101d33 55%,
-        #080d18
-    );
+  text-align: center;
+  padding: 85px 20px 75px;
+  background: radial-gradient(
+    ellipse at top,
+    #1b4773,
+    #10213a 52%,
+    #08111f
+  );
 }
 
-.hero-label {
-    color: var(--cyan);
-    border: 1px solid #286078;
-    border-radius: 30px;
-    padding: 7px 18px;
-    margin-bottom: 22px;
-    font-size: 13px;
+.eyebrow {
+  display: inline-block;
+  border: 1px solid #34708d;
+  border-radius: 30px;
+  padding: 6px 15px;
+  color: var(--cyan);
+  font-size: 12px;
+  letter-spacing: 1px;
+  margin-bottom: 20px;
 }
 
-.hero h1 {
-    font-size: clamp(38px, 7vw, 65px);
-    margin-bottom: 15px;
+h1 {
+  font-size: clamp(36px, 6vw, 62px);
+  line-height: 1.15;
+  margin-bottom: 16px;
 }
 
-.hero h1 span {
-    color: var(--blue);
+h1 span,
+.section-title span {
+  color: var(--blue);
 }
 
 .hero p {
-    color: var(--muted);
-    max-width: 750px;
-    margin-bottom: 25px;
+  max-width: 780px;
+  margin: 0 auto 24px;
+  color: var(--muted);
+}
+
+.actions {
+  display: flex;
+  gap: 12px;
+  justify-content: center;
+  flex-wrap: wrap;
 }
 
 .btn {
-    display: inline-block;
-    padding: 11px 22px;
-    background: #2563eb;
-    color: white;
-    border-radius: 8px;
-    margin: 5px;
-    font-weight: bold;
+  display: inline-block;
+  padding: 10px 19px;
+  border-radius: 8px;
+  background: #2563eb;
+  font-weight: 700;
 }
 
-.btn-outline {
-    background: transparent;
-    border: 1px solid #52749c;
+.btn.secondary {
+  background: transparent;
+  border: 1px solid #6383a8;
 }
 
-/* SECTIONS */
+.btn:hover {
+  filter: brightness(1.15);
+}
 
-.section {
-    max-width: 1100px;
-    margin: auto;
-    padding: 70px 25px;
+.wrap {
+  max-width: 1120px;
+  margin: auto;
+  padding: 65px 24px;
 }
 
 .section-title {
-    font-size: 30px;
-    margin-bottom: 25px;
+  font-size: 29px;
+  margin-bottom: 22px;
 }
 
-.section-title span {
-    color: var(--blue);
-}
-
+.panel,
 .card {
-    background: linear-gradient(145deg, #192b43, #111d30);
-    border: 1px solid var(--border);
-    border-radius: 15px;
-    padding: 25px;
-    transition: 0.3s;
-}
-
-.card:hover {
-    transform: translateY(-5px);
-    border-color: var(--blue);
-}
-
-.card h3 {
-    color: #93c5fd;
-    margin-bottom: 10px;
-}
-
-.card p {
-    color: var(--muted);
+  background: linear-gradient(
+    145deg,
+    var(--panel2),
+    var(--panel)
+  );
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  padding: 24px;
 }
 
 .grid {
-    display: grid;
-    grid-template-columns: repeat(
-        auto-fit,
-        minmax(250px, 1fr)
-    );
-    gap: 20px;
+  display: grid;
+  grid-template-columns: repeat(
+    auto-fit,
+    minmax(245px, 1fr)
+  );
+  gap: 18px;
+}
+
+.card h3 {
+  color: #a9d4ff;
+  margin-bottom: 9px;
+  font-size: 19px;
+}
+
+.card p,
+.panel p {
+  color: var(--muted);
+}
+
+.card ul {
+  padding-left: 19px;
+  color: var(--muted);
+}
+
+.tags {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.tag {
+  padding: 7px 13px;
+  border: 1px solid #31547e;
+  border-radius: 25px;
+  background: #172d49;
+  color: #b9dcff;
+  font-size: 13px;
 }
 
 .meta {
-    color: #94a9c4;
-    font-size: 13px;
-    margin-top: 10px;
+  font-size: 13px;
+  color: #9eb3cc;
+  margin-top: 9px;
 }
 
-/* SKILLS */
-
-.skills {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 12px;
+.role {
+  color: var(--gold);
+  font-size: 12px;
+  text-transform: uppercase;
+  letter-spacing: .8px;
+  margin-bottom: 7px;
 }
 
-.skill {
-    background: #172d49;
-    color: #a9d0ff;
-    border: 1px solid #31547e;
-    border-radius: 30px;
-    padding: 8px 16px;
-    font-size: 14px;
-}
-
-/* CONTACT */
-
-.contact {
-    text-align: center;
+.note {
+  border-left: 3px solid var(--cyan);
+  padding: 12px 16px;
+  background: #10243a;
+  border-radius: 0 8px 8px 0;
+  color: var(--muted);
+  margin-top: 18px;
 }
 
 footer {
-    text-align: center;
-    padding: 25px;
-    color: #94a3b8;
-    border-top: 1px solid var(--border);
-    font-size: 13px;
+  text-align: center;
+  padding: 25px;
+  border-top: 1px solid var(--line);
+  color: #9eb3cc;
+  font-size: 13px;
 }
 
-@media(max-width: 700px) {
-    .navbar {
-        flex-direction: column;
-        gap: 15px;
-    }
+@media(max-width: 650px) {
+  .nav {
+    justify-content: center;
+  }
 
-    .nav-links {
-        justify-content: center;
-        gap: 12px;
-    }
+  .navlinks {
+    justify-content: center;
+  }
 
-    .section {
-        padding: 50px 18px;
-    }
+  .wrap {
+    padding: 48px 17px;
+  }
 }
 </style>
 </head>
 
 <body>
 
-<!-- NAVBAR -->
+<!-- NAVIGATION -->
+<nav class="nav">
+  <div class="logo">Harish.</div>
 
-<nav class="navbar">
-
-    <div class="logo">Harish.</div>
-
-    <div class="nav-links">
-        <a href="#about">About</a>
-        <a href="#roles">Career</a>
-        <a href="#skills">Skills</a>
-        <a href="#experience">Experience</a>
-        <a href="#projects">Projects</a>
-        <a href="#certificates">Certificates</a>
-        <a href="#education">Education</a>
-        <a href="#contact">Contact</a>
-    </div>
-
+  <div class="navlinks">
+    <a href="#about">About</a>
+    <a href="#roles">Career Tracks</a>
+    <a href="#skills">Skills</a>
+    <a href="#experience">Experience</a>
+    <a href="#projects">Projects</a>
+    <a href="#education">Education</a>
+    <a href="#contact">Contact</a>
+  </div>
 </nav>
 
 <!-- HERO SECTION -->
-
 <header class="hero">
 
-    <div class="hero-label">
-        IT | QUALITY ASSURANCE | CYBERSECURITY
-    </div>
+  <div class="eyebrow">
+    IT • QUALITY ASSURANCE • CYBERSECURITY
+  </div>
 
-    <h1>Hello, I'm <span>Harish Solanki</span></h1>
+  <h1>
+    Harish R. <span>Solanki</span>
+  </h1>
 
-    <p>
-        MSc IT (Network Security) Graduate.
-        Interested in QA Testing, SOC Analyst L1,
-        VAPT, Cybersecurity and IT Infrastructure.
-    </p>
+  <p>
+    <strong>
+      QA Tester |
+      SOC Analyst L1 |
+      VAPT Trainee |
+      Server Administrator |
+      Computer Hardware & IT Support
+    </strong>
+  </p>
 
-    <div>
-        <a href="#projects" class="btn">
-            View Projects
-        </a>
+  <p>
+    MSc IT graduate specialising in Network Security,
+    with cybersecurity internship experience and academic
+    project work in reflected XSS and file encryption/decryption.
+    Interested in software quality, security monitoring,
+    vulnerability assessment, server administration,
+    computer hardware troubleshooting and IT operations.
+  </p>
 
-        <a href="mailto:harisolanki310@gmail.com"
-           class="btn btn-outline">
-            Contact Me
-        </a>
-    </div>
+  <div class="actions">
+    <a class="btn" href="#projects">Explore Projects</a>
+
+    <a class="btn secondary"
+       href="mailto:harisolanki310@gmail.com">
+       Email Me
+    </a>
+
+    <a class="btn secondary"
+       href="https://github.com/HariSolanki90"
+       target="_blank" rel="noopener">
+       GitHub
+    </a>
+
+    <a class="btn secondary"
+       href="https://www.linkedin.com/in/harishsolankilinkdin1"
+       target="_blank" rel="noopener">
+       LinkedIn
+    </a>
+  </div>
 
 </header>
 
 <main>
 
-<!-- ABOUT ME -->
+<!-- ABOUT SECTION -->
+<section class="wrap" id="about">
 
-<section class="section" id="about">
+  <h2 class="section-title">
+    About <span>Me</span>
+  </h2>
 
-    <h2 class="section-title">
-        About <span>Me</span>
-    </h2>
+  <div class="panel">
 
-    <div class="card">
+    <p>
+      I am an IT postgraduate from Ahmedabad, India,
+      with an MSc in Information Technology (Network Security)
+      and a Bachelor of Computer Applications.
 
-        <p>
-            Hello! I am Harish R. Solanki from Ahmedabad,
-            India. I have completed my Master of Science
-            in IT (Network Security) and Bachelor of
-            Computer Applications (BCA).
+      My academic work includes Windows Server, Linux Server
+      and PowerShell practicals in virtual lab environments,
+      along with projects involving Reflected Cross-Site
+      Scripting (XSS) and file encryption/decryption.
+    </p>
 
-            My academic work includes Windows Server,
-            Linux Server and PowerShell practicals in
-            virtual lab environments.
+    <p style="margin-top:12px">
+      I am seeking entry-level and trainee opportunities
+      across QA Testing, SOC Analyst L1, VAPT,
+      Server Administration and Computer Hardware / IT Support.
 
-            I have also completed cybersecurity internships
-            and academic projects related to application
-            security, Reflected XSS and file encryption.
+      I bring a learning mindset, analytical approach,
+      attention to detail and an interest in documenting
+      findings clearly and following defined processes.
+    </p>
 
-            I am looking for entry-level opportunities
-            in QA Testing, SOC Analyst L1 and VAPT.
-        </p>
-
+    <div class="note">
+      <strong>Profile positioning:</strong>
+      This portfolio presents these as career tracks.
+      Internship, academic practicals and hands-on IT
+      troubleshooting experience are stated separately;
+      it does not claim professional QA or SOC monitoring
+      experience that is not listed in the supplied resume.
     </div>
 
+  </div>
 </section>
 
 <!-- CAREER TRACKS -->
+<section class="wrap" id="roles">
 
-<section class="section" id="roles">
+  <h2 class="section-title">
+    Career <span>Tracks</span>
+  </h2>
 
-    <h2 class="section-title">
-        Career <span>Opportunities</span>
-    </h2>
+  <div class="grid">
 
-    <div class="grid">
+    <article class="card">
+      <div class="role">Track 01</div>
+      <h3>QA Tester / Software Testing</h3>
 
-        <div class="card">
-            <h3>QA Tester</h3>
-            <p>
-                Interested in software quality assurance,
-                manual testing, identifying application
-                issues and documenting test results.
-            </p>
-            <div class="meta">
-                Target: QA Trainee / Manual Tester
-            </div>
-        </div>
+      <p>
+        Interested in entry-level manual testing and
+        quality assurance roles, with a focus on understanding
+        requirements, checking application behaviour,
+        identifying issues and communicating findings clearly.
+      </p>
 
-        <div class="card">
-            <h3>SOC Analyst L1</h3>
-            <p>
-                Knowledge of cybersecurity fundamentals
-                and network security. Interested in
-                security monitoring, alert analysis
-                and incident response.
-            </p>
-            <div class="meta">
-                Target: SOC Analyst L1 / SOC Trainee
-            </div>
-        </div>
+      <p class="meta">
+        Target roles: QA Trainee • Manual Tester • Junior Software Tester
+      </p>
+    </article>
 
-        <div class="card">
-            <h3>VAPT / Penetration Testing</h3>
-            <p>
-                Academic exposure to Reflected XSS
-                and cybersecurity internship activities
-                involving vulnerability assessment.
-            </p>
-            <div class="meta">
-                Target: VAPT Trainee / Security Tester
-            </div>
-        </div>
+    <article class="card">
+      <div class="role">Track 02</div>
+      <h3>SOC Analyst L1</h3>
 
-    </div>
+      <p>
+        Cybersecurity foundation, internship exposure and
+        an academic Network Security background.
+        Interested in security monitoring, alert triage,
+        incident documentation and learning SOC workflows.
+      </p>
 
+      <p class="meta">
+        Target roles: SOC Analyst L1 • Security Operations Trainee
+        • Cybersecurity Analyst Trainee
+      </p>
+    </article>
+
+    <article class="card">
+      <div class="role">Track 03</div>
+      <h3>VAPT / Security Testing</h3>
+
+      <p>
+        Academic project exposure to reflected XSS and
+        cybersecurity internship exposure to VAPT-related
+        activities. Interested in vulnerability assessment,
+        web application security and ethical hacking.
+      </p>
+
+      <p class="meta">
+        Target roles: VAPT Trainee • Junior Security Tester
+        • Vulnerability Assessment Intern
+      </p>
+    </article>
+
+    <article class="card">
+      <div class="role">Track 04</div>
+      <h3>Server Administrator</h3>
+
+      <p>
+        Knowledge of Windows Server and Linux Server,
+        with academic virtual-lab practicals and an interest
+        in server setup, user and system administration,
+        basic configuration, maintenance and troubleshooting.
+      </p>
+
+      <p class="meta">
+        Target roles: Server Administrator Trainee
+        • Junior System Administrator
+        • Linux / Windows Support
+      </p>
+    </article>
+
+    <article class="card">
+      <div class="role">Track 05</div>
+      <h3>Computer Hardware & IT Support</h3>
+
+      <p>
+        Hands-on familiarity with computer and mobile hardware,
+        software installation, system setup and Windows / Linux
+        troubleshooting. Interested in diagnosing hardware
+        and software issues and providing end-user technical support.
+      </p>
+
+      <p class="meta">
+        Target roles: IT Support Technician
+        • Desktop Support Engineer
+        • Computer Hardware Technician
+      </p>
+    </article>
+
+  </div>
 </section>
 
-<!-- TECHNICAL SKILLS -->
+<!-- SKILLS SECTION -->
+<section class="wrap" id="skills">
 
-<section class="section" id="skills">
+  <h2 class="section-title">
+    Technical <span>Skills</span>
+  </h2>
 
-    <h2 class="section-title">
-        Technical <span>Skills</span>
-    </h2>
+  <div class="panel">
 
-    <div class="card">
+    <div class="tags">
 
-        <div class="skills">
+      <span class="tag">Cybersecurity Fundamentals</span>
+      <span class="tag">VAPT Concepts</span>
+      <span class="tag">Ethical Hacking Fundamentals</span>
+      <span class="tag">Reflected XSS (Academic Project)</span>
+      <span class="tag">Network Security</span>
+      <span class="tag">Networking / TCP/IP</span>
 
-            <span class="skill">Cybersecurity</span>
-            <span class="skill">VAPT Concepts</span>
-            <span class="skill">Ethical Hacking</span>
-            <span class="skill">Network Security</span>
-            <span class="skill">TCP/IP</span>
-            <span class="skill">Windows Server</span>
-            <span class="skill">Linux Server</span>
-            <span class="skill">PowerShell</span>
-            <span class="skill">Python</span>
-            <span class="skill">SQL</span>
-            <span class="skill">HTML</span>
-            <span class="skill">CSS</span>
-            <span class="skill">.NET</span>
-            <span class="skill">MS Excel</span>
-            <span class="skill">Documentation</span>
+      <span class="tag">Windows Server</span>
+      <span class="tag">Linux Server</span>
+      <span class="tag">Server Administration Fundamentals</span>
+      <span class="tag">System Setup & Configuration</span>
 
-        </div>
+      <span class="tag">Computer Hardware Troubleshooting</span>
+      <span class="tag">Desktop / Laptop Support</span>
+      <span class="tag">Software Installation</span>
+      <span class="tag">Windows / Linux Troubleshooting</span>
+      <span class="tag">IT Support</span>
+      <span class="tag">Basic Mobile Hardware / Software Support</span>
 
-        <p class="meta">
-            Server and PowerShell skills include
-            academic practical work in virtual labs.
-        </p>
+      <span class="tag">PowerShell</span>
+      <span class="tag">Python Fundamentals</span>
+      <span class="tag">SQL / MS SQL</span>
+      <span class="tag">HTML</span>
+      <span class="tag">CSS</span>
+      <span class="tag">.NET</span>
+
+      <span class="tag">MS Excel</span>
+      <span class="tag">PowerPoint</span>
+      <span class="tag">Research & Information Analysis</span>
+      <span class="tag">Documentation</span>
 
     </div>
 
+    <p class="meta">
+      Windows Server, Linux Server and PowerShell:
+      academic practical work in virtual lab environments.
+      Hardware / desktop support, software installation,
+      system setup and troubleshooting are listed as
+      practical skill areas. Programming and security items
+      are presented at the level stated in the supplied resume.
+    </p>
+
+  </div>
 </section>
 
-<!-- INTERNSHIPS -->
+<!-- EXPERIENCE SECTION -->
+<section class="wrap" id="experience">
 
-<section class="section" id="experience">
+  <h2 class="section-title">
+    Internship <span>Experience</span>
+  </h2>
 
-    <h2 class="section-title">
-        Internship <span>Experience</span>
-    </h2>
+  <div class="grid">
 
-    <div class="grid">
+    <article class="card">
 
-        <div class="card">
+      <div class="role">3-Month Internship</div>
 
-            <h3>Cyber Security Intern</h3>
+      <h3>Cyber Security Intern</h3>
 
-            <p><strong>Codevirus Security</strong></p>
+      <p><strong>Codevirus Security</strong></p>
 
-            <p>
-                Completed a three-month cybersecurity
-                internship, including exposure to
-                Vulnerability Assessment and Penetration
-                Testing (VAPT).
-            </p>
+      <p>
+        Worked on cybersecurity internship projects,
+        including exposure to Vulnerability Assessment
+        and Penetration Testing (VAPT).
+      </p>
 
-            <div class="meta">
-                3 Months | Certificate: 31 July 2026
-            </div>
+      <p class="meta">
+        Certificate issued: 31 July 2026
+      </p>
 
-        </div>
+    </article>
 
-        <div class="card">
+    <article class="card">
 
-            <h3>Cyber Security & Ethical Hacking Intern</h3>
+      <div class="role">2-Month Internship</div>
 
-            <p>
-                <strong>CODTECH IT Solutions Pvt. Ltd.</strong>
-            </p>
+      <h3>Cyber Security & Ethical Hacking Intern</h3>
 
-            <p>
-                Completed a Cyber Security and
-                Ethical Hacking internship programme.
-            </p>
+      <p>
+        <strong>CODTECH IT Solutions Pvt. Ltd.</strong>
+      </p>
 
-            <div class="meta">
-                5 January 2025 – 5 March 2025
-            </div>
+      <p>
+        Completed the Cyber Security & Ethical Hacking
+        internship programme.
+      </p>
 
-        </div>
+      <p class="meta">
+        5 January 2025 – 5 March 2025
+      </p>
 
-    </div>
+    </article>
 
+  </div>
 </section>
 
-<!-- PROJECTS -->
+<!-- PROJECTS SECTION -->
+<section class="wrap" id="projects">
 
-<section class="section" id="projects">
+  <h2 class="section-title">
+    Academic <span>Projects</span>
+  </h2>
 
-    <h2 class="section-title">
-        Academic <span>Projects</span>
-    </h2>
+  <div class="grid">
 
-    <div class="grid">
+    <article class="card">
 
-        <div class="card">
+      <div class="role">Project 01 • MSc IT</div>
 
-            <h3>Reflected XSS</h3>
+      <h3>Reflected Cross-Site Scripting (XSS)</h3>
 
-            <p>
-                Academic group project focused on
-                Reflected Cross-Site Scripting (XSS).
-                Completed with a team of three members.
-            </p>
+      <p>
+        Academic group project focused on Reflected
+        Cross-Site Scripting. Completed with a team
+        of three members during MSc IT (Network Security).
+      </p>
 
-            <div class="meta">
-                MSc IT | Group Project
-            </div>
+      <p class="meta">
+        Group project • 3 members
+      </p>
 
-        </div>
+    </article>
 
-        <div class="card">
+    <article class="card">
 
-            <h3>File Encryption and Decryption</h3>
+      <div class="role">Project 02 • MSc IT</div>
 
-            <p>
-                Individual academic project focused
-                on protecting files through encryption
-                and recovering them through decryption.
-            </p>
+      <h3>File Encryption and Decryption</h3>
 
-            <div class="meta">
-                MSc IT | Individual Project
-            </div>
+      <p>
+        Individual academic project exploring file
+        protection through encryption and recovery
+        through decryption.
+      </p>
 
-        </div>
+      <p class="meta">
+        Individual project
+      </p>
 
-        <div class="card">
+    </article>
 
-            <h3>Tours and Travels Website</h3>
+    <article class="card">
 
-            <p>
-                Developed an academic Tours and Travels
-                website project during BCA.
-            </p>
+      <div class="role">Project 03 • BCA</div>
 
-            <div class="meta">
-                BCA Final Semester Project
-            </div>
+      <h3>Tours and Travels Website</h3>
 
-        </div>
+      <p>
+        Developed an academic Tours and Travels website
+        project during the final semester of Bachelor
+        of Computer Applications.
+      </p>
 
-    </div>
+      <p class="meta">
+        BCA final-semester project
+      </p>
 
+    </article>
+
+  </div>
 </section>
 
-<!-- CERTIFICATES -->
+<!-- CERTIFICATIONS SECTION -->
+<section class="wrap" id="certificates">
 
-<section class="section" id="certificates">
+  <h2 class="section-title">
+    Certifications & <span>Training</span>
+  </h2>
 
-    <h2 class="section-title">
-        Certificates & <span>Training</span>
-    </h2>
+  <div class="grid">
 
-    <div class="grid">
+    <article class="card">
+      <h3>Cyber Security Internship</h3>
+      <p>Codevirus Security — 3-month internship.</p>
+      <p class="meta">Certificate issued 31 July 2026</p>
+    </article>
 
-        <div class="card">
-            <h3>Cyber Security Internship</h3>
-            <p>Codevirus Security</p>
-            <div class="meta">31 July 2026</div>
-        </div>
+    <article class="card">
+      <h3>Cyber Security & Ethical Hacking</h3>
+      <p>
+        CODTECH IT Solutions Pvt. Ltd. —
+        Internship Experience Certificate.
+      </p>
+      <p class="meta">January–March 2025</p>
+    </article>
 
-        <div class="card">
-            <h3>Advanced Ethical Hacking in Hindi</h3>
-            <p>GUVI</p>
-            <div class="meta">30 July 2024</div>
-        </div>
+    <article class="card">
+      <h3>Android Application Security Fundamentals</h3>
+      <p>Mobile Hacking Lab — Certificate of Completion.</p>
+      <p class="meta">20 January 2025</p>
+    </article>
 
-        <div class="card">
-            <h3>Android Application Security Fundamentals</h3>
-            <p>Mobile Hacking Lab</p>
-            <div class="meta">20 January 2025</div>
-        </div>
+    <article class="card">
+      <h3>Advanced Ethical Hacking in Hindi</h3>
+      <p>GUVI — Certificate of Completion.</p>
+      <p class="meta">30 July 2024</p>
+    </article>
 
-        <div class="card">
-            <h3>Cyber Security & Ethical Hacking</h3>
-            <p>CODTECH IT Solutions Pvt. Ltd.</p>
-            <div class="meta">January – March 2025</div>
-        </div>
+    <article class="card">
+      <h3>Data Visualization in Python</h3>
+      <p>
+        GUVI — Learn Matplotlib, Seaborn & Data Storytelling.
+      </p>
+      <p class="meta">1 August 2026</p>
+    </article>
 
-        <div class="card">
-            <h3>Data Visualization in Python</h3>
-            <p>GUVI</p>
-            <div class="meta">1 August 2026</div>
-        </div>
-
-    </div>
-
+  </div>
 </section>
 
-<!-- EDUCATION -->
+<!-- EDUCATION SECTION -->
+<section class="wrap" id="education">
 
-<section class="section" id="education">
+  <h2 class="section-title">
+    Education
+  </h2>
 
-    <h2 class="section-title">
-        My <span>Education</span>
-    </h2>
+  <div class="grid">
 
-    <div class="grid">
+    <article class="card">
 
-        <div class="card">
+      <h3>Master of Science in Information Technology</h3>
 
-            <h3>Master of Science in IT</h3>
+      <p>Specialisation: Network Security</p>
 
-            <p>Specialisation: Network Security</p>
+      <p>Gujarat University</p>
 
-            <p>Gujarat University</p>
+      <p class="meta">
+        2023–2025 • First Class with Distinction
+      </p>
 
-            <div class="meta">
-                2023 – 2025
-            </div>
+    </article>
 
-        </div>
+    <article class="card">
 
-        <div class="card">
+      <h3>Bachelor of Computer Applications (BCA)</h3>
 
-            <h3>Bachelor of Computer Applications</h3>
+      <p>Lokmanya College of Computer Applications</p>
 
-            <p>Lokmanya College of Computer Applications</p>
+      <p>Gujarat University</p>
 
-            <p>Gujarat University</p>
+      <p class="meta">
+        2018–2022
+      </p>
 
-            <div class="meta">
-                2018 – 2022
-            </div>
+    </article>
 
-        </div>
-
-    </div>
-
+  </div>
 </section>
 
-<!-- CONTACT -->
+<!-- CONTACT SECTION -->
+<section class="wrap" id="contact">
 
-<section class="section" id="contact">
+  <h2 class="section-title">
+    Contact <span>Me</span>
+  </h2>
 
-    <h2 class="section-title">
-        Contact <span>Me</span>
-    </h2>
+  <div class="panel" style="text-align:center">
 
-    <div class="card contact">
+    <p>
+      Open to entry-level, trainee and junior opportunities
+      in QA Testing, SOC / Cybersecurity, VAPT,
+      Server Administration and Computer Hardware / IT Support.
+    </p>
 
-        <p>
-            Open to QA Testing, SOC Analyst L1,
-            VAPT and Cybersecurity opportunities.
-        </p>
+    <p style="margin:12px 0">
+      <strong>Ahmedabad, Gujarat, India</strong>
+      • +91 8320864315
+      • harisolanki310@gmail.com
+    </p>
 
-        <p>
-            Ahmedabad, Gujarat, India
-        </p>
+    <div class="actions">
 
-        <p>
-            +91 8320864315
-        </p>
+      <a class="btn"
+         href="mailto:harisolanki310@gmail.com">
+         Email Me
+      </a>
 
-        <p>
-            harisolanki310@gmail.com
-        </p>
+      <a class="btn secondary"
+         href="https://github.com/HariSolanki90"
+         target="_blank" rel="noopener">
+         GitHub
+      </a>
 
-        <a href="mailto:harisolanki310@gmail.com"
-           class="btn">
-            Email Me
-        </a>
-
-        <a href="https://github.com/HariSolanki90"
-           target="_blank"
-           class="btn btn-outline">
-            GitHub
-        </a>
-
-        <a href="https://www.linkedin.com/in/harishsolankilinkdin1"
-           target="_blank"
-           class="btn btn-outline">
-            LinkedIn
-        </a>
+      <a class="btn secondary"
+         href="https://www.linkedin.com/in/harishsolankilinkdin1"
+         target="_blank" rel="noopener">
+         LinkedIn
+      </a>
 
     </div>
 
+  </div>
 </section>
 
 </main>
 
 <footer>
-    © 2026 Harish R. Solanki. All Rights Reserved.
+  © 2026 Harish R. Solanki. All rights reserved.
 </footer>
 
 </body>
